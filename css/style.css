@@ -13531,6 +13531,24 @@ textarea.form-control {
   }
 }
 
+@media(max-width: 400px) {
+  .navbar-toggler-pad {
+    padding-right: 25dvw !important;
+  } 
+}
+
+@media(min-width: 401px) and (max-width: 699px) {
+  .navbar-toggler-pad {
+    padding-right: 20dvw !important;
+  } 
+}
+
+@media(min-width: 700px) and (max-width: 990px) {
+  .navbar-toggler-pad {
+    padding-right: 10dvw !important;
+  } 
+}
+
 .block-9 .form-control {
   outline: none !important;
   -webkit-box-shadow: none !important;
